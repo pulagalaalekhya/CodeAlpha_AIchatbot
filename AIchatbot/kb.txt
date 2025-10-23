@@ -1,0 +1,5 @@
+hello||Hello! How can I help you?
+hi||Hi there! What can I do for you?
+how are you||I'm a program, but thanks for asking! How can I help?
+what is your name||I am CodeAlphaBot - a simple Java chatbot.
+bye||Goodbye! Have a nice day.
